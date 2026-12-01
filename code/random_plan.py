@@ -1,7 +1,7 @@
 import argparse
 import random
 
-from file1 import random_plan
+from code.generator import random_plan
 
 
 def generate_instance(N, L, U, t_frac, e_min, e_max, spread, seed):
