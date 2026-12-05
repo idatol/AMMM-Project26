@@ -5,8 +5,12 @@
 set -e
 mkdir -p instances
 
-# (c)(iii) + (d): increasing size, same parameters. CPLEX needs from
-for N in 20000 30000 40000 50000 60000 80000 100000; do
+# (c)(iii) + (d): increasing size, same parameters.
+# 40k-200k: CPLEX solves them to optimality in 1-30 min (about 1-4 min here).
+# 250k-400k: CPLEX hits the 30 min time limit (tilim = 1800) without proving
+#            optimality, they show where CPLEX stops scaling.
+# (20k, 30k and 50k were dropped: CPLEX solved them in under 1 min.)
+for N in 40000 60000 80000 100000 200000 250000 300000 400000; do
   python3 code/random_plan.py instances/big_$N.dat --n $N --l 10 --u 40 \
     --t-frac 0.5 --e-min 100 --e-max 200 --spread 30 --seed 1
 done

@@ -1,0 +1,59 @@
+
+<<< setup
+
+
+<<< generate
+
+Version identifier: 22.2.0.0 | 2026-05-04 | 5dff98e58
+CPXPARAM_TimeLimit                               1800
+CPXPARAM_MIP_Tolerances_MIPGap                   0
+Tried aggregator 2 times.
+Aggregator has done 1 substitutions...
+MIP Presolve eliminated 11 rows and 9 columns.
+MIP Presolve modified 9 coefficients.
+Aggregator did 1 substitutions.
+Reduced MIP has 1199958 rows, 799990 columns, and 22398244 nonzeros.
+Reduced MIP has 799990 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 3.49 sec. (11669.61 ticks)
+Probing time = 0.67 sec. (163.02 ticks)
+Tried aggregator 1 time.
+Detecting symmetries...
+Reduced MIP has 1199958 rows, 799990 columns, and 22398244 nonzeros.
+Reduced MIP has 799990 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 4.41 sec. (9976.59 ticks)
+Probing time = 0.75 sec. (163.03 ticks)
+Clique table members: 400044.
+MIP emphasis: balance optimality and feasibility.
+MIP search method: dynamic search.
+Parallel mode: deterministic, using up to 10 threads.
+Root relaxation solution time = 518.86 sec. (327395.15 ticks)
+
+        Nodes                                         Cuts/
+   Node  Left     Objective  IInf  Best Integer    Best Bound    ItCnt     Gap
+
+*     0+    0                       2.77130e+07        0.0000           100.00%
+      0     0   2.62726e+07    11   2.77130e+07   2.62726e+07   365593    5.20%
+Heuristic still looking.
+Heuristic still looking.
+Advanced basis not built.
+
+Root node processing (before b&c):
+  Real time             = 1800.60 sec. (838864.25 ticks)
+Parallel b&c, 10 threads:
+  Real time             =    0.00 sec. (0.00 ticks)
+  Sync time (average)   =    0.00 sec.
+  Wait time (average)   =    0.00 sec.
+                          ------------
+Total (root+branch&cut) = 1800.60 sec. (838864.25 ticks)
+
+<<< solve
+
+
+OBJECTIVE: 2.771302e+7
+
+<<< post process
+
+
+<<< done
+
+wall time: 1806 s
