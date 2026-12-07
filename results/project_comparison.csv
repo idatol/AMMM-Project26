@@ -1,0 +1,7 @@
+instance,N,cplex_energy,cplex_time_s,cplex_ticks,cplex_optimal,cplex_bound,greedy_energy,greedy_time_s,greedy_gap_pct,greedy_bound_gap_pct,greedy_ok,ls_energy,ls_time_s,ls_gap_pct,ls_bound_gap_pct,ls_ok,grasp_energy,grasp_time_s,grasp_iterations,grasp_gap_pct,grasp_bound_gap_pct,grasp_ok
+project.1,6,8,0.01,0.13,True,8,9,0.0,12.5,12.5,True,8,0.0,0.0,0.0,True,8,2.0,79592,0.0,0.0,True
+project.2,6,2,0.0,0.04,True,2,2,0.0,0.0,0.0,True,2,0.0,0.0,0.0,True,2,2.0,200902,0.0,0.0,True
+project.4,6,7,0.0,0.14,True,7,8,0.0,14.2857,14.2857,True,7,0.0,0.0,0.0,True,7,2.0,91601,0.0,0.0,True
+project.5,6,6,0.0,0.14,True,6,6,0.0,0.0,0.0,True,6,0.0,0.0,0.0,True,6,2.0,111277,0.0,0.0,True
+project.3,7,13,0.0,0.12,True,13,,0.0,,,,,,,,,13,2.0,71765,0.0,0.0,True
+project.6,7,8,0.0,0.21,True,8,8,0.0,0.0,0.0,True,8,0.0,0.0,0.0,True,8,2.0,243745,0.0,0.0,True

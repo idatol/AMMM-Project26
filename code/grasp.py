@@ -17,6 +17,12 @@ from local_search import local_search
 #   2. Local search on the constructed solution.
 #   3. Keep the best solution seen so far.
 #
+# The FIRST iteration uses the plain greedy (no randomness, alpha = 0), so
+# GRASP is never worse than greedy + local search. This matters for large N,
+# where a single iteration can take longer than the whole time limit.
+# The time limit is checked before each iteration, so the last iteration can
+# go over it.
+#
 # RCL (minimization, q = greedy cost from greedy.py):
 #   RCL = { c : q(c) <= (1 + alpha) * q_min }
 #   alpha = 0    -> only the cheapest candidates (= pure greedy, random ties)
@@ -42,7 +48,10 @@ def grasp(inst, alpha, max_time, max_iters, seed):
 
     while it < max_iters and time.time() - start < max_time:
         it += 1
-        blocks = construct(inst, alpha, rng)
+        if it == 1:
+            blocks = construct(inst)              # plain greedy
+        else:
+            blocks = construct(inst, alpha, rng)  # randomized (RCL)
         if blocks is None:
             continue           # this construction got stuck: try again
 

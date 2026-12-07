@@ -7,3 +7,6 @@
 # Python
 __pycache__/
 *.pyc
+
+# Written by the OPL IDE / run_cplex.sh before it is moved to solutions/
+CourseProject/output.sol

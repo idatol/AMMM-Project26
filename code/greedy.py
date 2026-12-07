@@ -32,6 +32,7 @@ def block_sum(S, a, b):
     """
     return S[b] - S[a - 1]
 
+
 def new_block_candidates(inst, blocks):
     """
     All (None, (a, b)) such that L <= b-a+1 <= U, b <= N, and there is at
@@ -129,17 +130,16 @@ def greedy(inst):
         best = None
         best_cost = None
         for cand in candidates:
-                c = cost(cand, SP, SE, R)
-                if c is not None and (best is None or c < best_cost):
-                    best = cand
-                    best_cost = c
-
+            c = cost(cand, SP, SE, R)
+            if c is not None and (best is None or c < best_cost):
+                best = cand
+                best_cost = c
 
         # No usable candidate left: the greedy is stuck
         if best is None:
             return None
 
-        # (Glemmer du profit, blir løkken feil!)
+        # Update the profit before the next round (R depends on it)
         profit += added(SP, best)
         blocks = apply(blocks, best)
 
